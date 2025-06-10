@@ -1,14 +1,16 @@
 """See README for description."""
+
 from distutils.core import setup
 # import mpctools
 
-setup(name="MPCTools",
+setup(
+    name="MPCTools",
     # dependencies
     install_requires=[
-      "casadi==3.6.0",
-      "numpy==1.23.5",
-      ],
-    version='2.4.2',
+        "casadi==3.5.5",
+        "numpy==1.23.5",
+    ],
+    version="2.4.2",
     description="Nonlinear MPC tools for use with CasADi",
     author="Michael Risbeck",
     author_email="risbeck@wisc.edu",
